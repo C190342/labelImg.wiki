@@ -1,5 +1,5 @@
-## 3. Installation.
-### 3.1. Prerequisites.
+## 1. Installation.
+### 1.1. Prerequisites.
 The installation below is used for Windows OS with Anaconda. Therefore, we need to install Anaconda to have an Anaconda terminal.
 
 Follow the link below to install Anaconda in Windows:
@@ -9,7 +9,7 @@ Follow the link below to install Anaconda in Windows:
 Follow the link below to download Anaconda in Windows:
 
 * [https://www.anaconda.com/products/individual#download](https://www.anaconda.com/products/individual#download)
-### 3.2. Installing LabelImg in Windows with Anaconda.
+### 1.2. Installing LabelImg in Windows with Anaconda.
 Install Anaconda as described in the above session.
 
 **Create a new environment in Anaconda.**
@@ -27,7 +27,7 @@ E.g:
 * `conda create -n labelimg`
 
 * `conda activate labelimg`
-### 3.3. Install python/tensorflow.
+### 1.3. Install python/tensorflow.
 Please note that we only install the python version which is older than 3.8.x because the latest tensorflow version is not compatible with python version > 3.8.0.
 
 Do the following commands:
@@ -40,7 +40,7 @@ Install tensorflow:
 
 * `conda install tensorflow`
 _★ this command will install the latest version of tensorflow_
-### 3.4. Install pyqt and lxml.
+### 1.4. Install pyqt and lxml.
 These are prerequisite packages needed to be imported before running labelImg.
 
 Install pyqt 5:
@@ -50,7 +50,7 @@ Install pyqt 5:
 Install lxml:
 
 * `conda install -c anaconda lxml`
-### 3.5. Install labelImg package.
+### 1.5. Install labelImg package.
 Download package github labelImg from [https://github.com/tzutalin/labelImg](https://github.com/tzutalin/labelImg) and extract into folder.
 
 Change the current directory to the folder of labelImg.
@@ -81,7 +81,7 @@ Then it opens a window of labelImg app. In View menu, tick Auto Save Mode — th
 
 ***
 
-## 4. Open labelImg after the first installation.
+## 2. Open labelImg after the first installation.
 Open anaconda terminal;
 
 Change the current directory to the labelImg folder (please remember to change the current directory path in anaconda to the labelImg folder when opening this tool):
